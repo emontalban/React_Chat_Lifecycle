@@ -3,11 +3,10 @@ import { NavLink } from 'react-router-dom';
 
 export default function () { 
     return (
-      <div>
-    <div><NavLink exact to = "/">Discussion</NavLink></div>
-     <div><NavLink exact to = "/rules">Rules</NavLink></div>
-     <div><NavLink exact to = "/workflow">Workflow</NavLink></div>
-      </div>
-    );
-  
+      <nav className="navigation">
+        <NavLink exact to = "/" activeClassName="navigation__link--active">Discussion</NavLink>
+        <NavLink exact to = "/rules" activeClassName="navigation__link--active">Rules</NavLink>
+        <NavLink exact to = "/workflow" activeClassName="navigation__link--active">Workflow</NavLink>
+      </nav>
+    ); 
 }

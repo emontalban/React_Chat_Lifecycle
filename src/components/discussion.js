@@ -22,10 +22,12 @@ export default class Discussion extends Component {
   render() {
     const {pageTitle, currenTime} = this.state;
     return (
-      <div>
-       <h1>{pageTitle}</h1>
-       <p>{currenTime}</p>
-      </div>
+      <section className="lifecycle-card lifecycle-card--discussion">
+       <span className="lifecycle-step">Mount + update</span>
+       <h2>{pageTitle}</h2>
+       <p className="lifecycle-description">This component starts an interval in componentDidMount and clears it in componentWillUnmount.</p>
+       <div className="time-panel">{currenTime}</div>
+      </section>
     );
   }
 }

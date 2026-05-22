@@ -57,12 +57,18 @@ export default class Workflow extends Component {
     console.log("render");
 
     return (
-      <div>
-        <h1>Workflow</h1>
+      <section className="lifecycle-card lifecycle-card--workflow">
+        <span className="lifecycle-step">Full cycle</span>
+        <h2>{this.state.pageTitle}</h2>
+        <p className="lifecycle-description">Use the controls to trigger state updates and follow the order in the console.</p>
 
-        <input type="text" onKeyUp={e => this.handleKeyUp(e)} />
-        <button onClick={this.handleClick}>Click Me</button>
-      </div>
+        <div className="workflow-actions">
+          <input type="text" placeholder="Type to update state" onKeyUp={e => this.handleKeyUp(e)} />
+          <button onClick={this.handleClick}>Click Me</button>
+        </div>
+
+        <div className="console-note">Check the browser console to see constructor, render, update, and unmount logs.</div>
+      </section>
     );
   }
 }

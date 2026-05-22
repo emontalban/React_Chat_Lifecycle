@@ -7,7 +7,10 @@ export default class App extends Component {
   render() {
     return (
       <div className='app'>
-        <h1>DevCamp React Starter</h1>
+        <header className="app-header">
+          <p className="app-kicker">React lifecycle demo</p>
+          <h1>Component Lifecycle</h1>
+        </header>
      <Navigation/>
      <PageContent/>
       </div>

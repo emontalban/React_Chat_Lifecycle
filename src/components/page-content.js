@@ -6,13 +6,13 @@ import Workflow from './workflow';
 
 export default function() {  
     return (
-      <div>
+       <main className="page-content">
         <Switch>
             <Route exact path ="/" component ={Discussion}/>
             <Route exact path ="/rules" component ={Rules}/>
             <Route exact path ="/workflow" component ={Workflow}/>
         </Switch>
-      </div>
+      </main>
     );
  
 }
