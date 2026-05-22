@@ -65,8 +65,24 @@ Y con eso debería funcionar:
 ```bash
 npm start
 ```
+## Instalar React Router
 
+React Router nos permite crear navegación entre páginas en aplicaciones React.
 
+**Opción 1: Añadir la dependencia manualmente ** 
+
+Podemos añadir la dependencia en package.json:
+```json
+"react-router-dom": "4.2.2"
+``` 
+Después ejecutamos:
+```bash
+npm install
+```
+**Opción 2: Instalar directamente desde la terminal**
+```bash
+npm install react-router-dom@4.2.2 
+```
 ## Class properties en Babel
 
 Si se quieren usar funciones de clase con flecha dentro de componentes React:
