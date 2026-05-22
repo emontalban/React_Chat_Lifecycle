@@ -13,6 +13,7 @@ module.exports = {
         loader: "babel",
         query: {
           presets: ["react", "env"],
+          plugins: ["transform-class-properties"],
         },
       },
     ],
